@@ -74,8 +74,8 @@ SPDX-License-Identifier: MIT
     <ItemGroup>
         <PackageReference Include="JetBrains.Lifetimes" Version="2027.1.0" />
         <PackageReference Include="MessageBox.Avalonia" Version="12.1.0" />
-        <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="11.0.0" />
-        <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.0" />
+        <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="11.0.1" />
+        <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.1" />
         <PackageReference Include="Serilog.Extensions.Logging" Version="11.0.1" />
         <PackageReference Include="Serilog.Settings.Configuration" Version="11.0.1" />
         <PackageReference Include="Serilog.Sinks.Console" Version="6.1.2" />
